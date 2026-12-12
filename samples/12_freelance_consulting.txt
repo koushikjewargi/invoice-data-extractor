@@ -1,0 +1,10 @@
+KAI PATEL DATA CONSULTING
+Invoice No: KP-507
+Date: December 6, 2026
+
+Line Items:
+- ETL Pipeline Architecture Review | Qty 6 hrs | Rate $150.00 | Amount $900.00
+- BigQuery Cost Optimization       | Qty 4 hrs | Rate $150.00 | Amount $600.00
+
+Consulting Tax (5%): $75.00
+Total: $1,575.00

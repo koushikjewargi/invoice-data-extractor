@@ -1,0 +1,11 @@
+IRONWOOD STEAKHOUSE
+Check #CHK-9921
+Date: 2026-11-25
+
+2  Ribeye 14oz        52.00    104.00
+1  Caesar Salad       14.00     14.00
+3  Craft Soda          4.50     13.50
+
+Subtotal                       131.50
+Tax                             11.84
+GRAND TOTAL                    158.34

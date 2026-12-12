@@ -1,0 +1,13 @@
+MERIDIAN FREIGHT & LOGISTICS
+780 Harbor Blvd, Seattle, WA 98101
+Invoice No: MFL-2026-331
+Issue Date: 2026-11-03
+
+Line Items:
+- Palletized Air Freight (CHI -> SEA)   Qty 3   @ $320.00   = $960.00
+- Customs Brokerage Fee                 Qty 1   @ $125.00   = $125.00
+- Cold Chain Handling Surcharge         Qty 2   @ $75.00    = $150.00
+
+Subtotal: $1,235.00
+Tax: $65.00
+TOTAL AMOUNT DUE: $1,410.00

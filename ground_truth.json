@@ -1,0 +1,419 @@
+{
+  "01_b2b_cloud_services.txt": {
+    "layout": "standard_b2b",
+    "expected_mismatch": false,
+    "expected": {
+      "vendor": "Stratus Cloud Systems Inc.",
+      "invoice_number": "INV-2026-1042",
+      "date": "2026-10-15",
+      "line_items": [
+        {
+          "description": "Dedicated Kubernetes Cluster",
+          "quantity": 2.0,
+          "unit_price": 450.0,
+          "amount": 900.0
+        },
+        {
+          "description": "Managed Postgres (500GB)",
+          "quantity": 1.0,
+          "unit_price": 220.0,
+          "amount": 220.0
+        },
+        {
+          "description": "Outbound Data Transfer (TB)",
+          "quantity": 5.0,
+          "unit_price": 18.0,
+          "amount": 90.0
+        }
+      ],
+      "tax": 96.8,
+      "total": 1306.8
+    }
+  },
+  "02_b2b_office_supplies.txt": {
+    "layout": "standard_b2b",
+    "expected_mismatch": false,
+    "expected": {
+      "vendor": "Apex Office Supply Co.",
+      "invoice_number": "AOS-88912",
+      "date": "2026-10-22",
+      "line_items": [
+        {
+          "description": "Ergonomic Mesh Task Chair",
+          "quantity": 4.0,
+          "unit_price": 215.0,
+          "amount": 860.0
+        },
+        {
+          "description": "Standing Desk Converter",
+          "quantity": 2.0,
+          "unit_price": 145.5,
+          "amount": 291.0
+        },
+        {
+          "description": "Laser Printer Toner Pack",
+          "quantity": 3.0,
+          "unit_price": 64.0,
+          "amount": 192.0
+        }
+      ],
+      "tax": 107.44,
+      "total": 1450.44
+    }
+  },
+  "03_b2b_logistics_mismatch.txt": {
+    "layout": "standard_b2b",
+    "expected_mismatch": true,
+    "expected": {
+      "vendor": "Meridian Freight & Logistics",
+      "invoice_number": "MFL-2026-331",
+      "date": "2026-11-03",
+      "line_items": [
+        {
+          "description": "Palletized Air Freight (CHI -> SEA)",
+          "quantity": 3.0,
+          "unit_price": 320.0,
+          "amount": 960.0
+        },
+        {
+          "description": "Customs Brokerage Fee",
+          "quantity": 1.0,
+          "unit_price": 125.0,
+          "amount": 125.0
+        },
+        {
+          "description": "Cold Chain Handling Surcharge",
+          "quantity": 2.0,
+          "unit_price": 75.0,
+          "amount": 150.0
+        }
+      ],
+      "tax": 65.0,
+      "total": 1410.0
+    }
+  },
+  "04_b2b_software_license.txt": {
+    "layout": "standard_b2b",
+    "expected_mismatch": false,
+    "expected": {
+      "vendor": "Verdant Security Labs",
+      "invoice_number": "VSL-9041",
+      "date": "2026-11-12",
+      "line_items": [
+        {
+          "description": "Enterprise SSO Seat (Annual)",
+          "quantity": 15.0,
+          "unit_price": 40.0,
+          "amount": 600.0
+        },
+        {
+          "description": "SOC2 Compliance Audit Add-on",
+          "quantity": 1.0,
+          "unit_price": 350.0,
+          "amount": 350.0
+        }
+      ],
+      "tax": 0.0,
+      "total": 950.0
+    }
+  },
+  "05_receipt_bistro.txt": {
+    "layout": "restaurant_receipt",
+    "expected_mismatch": false,
+    "expected": {
+      "vendor": "La Petite Bistro",
+      "invoice_number": "R-4410",
+      "date": "2026-11-18",
+      "line_items": [
+        {
+          "description": "Truffle Fries",
+          "quantity": 2.0,
+          "unit_price": 12.0,
+          "amount": 24.0
+        },
+        {
+          "description": "Steak Frites",
+          "quantity": 1.0,
+          "unit_price": 34.0,
+          "amount": 34.0
+        },
+        {
+          "description": "Sparkling Water",
+          "quantity": 2.0,
+          "unit_price": 5.5,
+          "amount": 11.0
+        }
+      ],
+      "tax": 6.12,
+      "total": 75.12
+    }
+  },
+  "06_receipt_cafe_zero_tax.txt": {
+    "layout": "restaurant_receipt",
+    "expected_mismatch": false,
+    "expected": {
+      "vendor": "Cedar Street Coffee Roasters",
+      "invoice_number": "CSR-772",
+      "date": "2026-11-20",
+      "line_items": [
+        {
+          "description": "Oat Milk Cortado",
+          "quantity": 2.0,
+          "unit_price": 4.75,
+          "amount": 9.5
+        },
+        {
+          "description": "Almond Croissant",
+          "quantity": 1.0,
+          "unit_price": 4.25,
+          "amount": 4.25
+        },
+        {
+          "description": "Whole Bean Bag 12oz",
+          "quantity": 1.0,
+          "unit_price": 18.0,
+          "amount": 18.0
+        }
+      ],
+      "tax": 0.0,
+      "total": 31.75
+    }
+  },
+  "07_receipt_steakhouse_mismatch.txt": {
+    "layout": "restaurant_receipt",
+    "expected_mismatch": true,
+    "expected": {
+      "vendor": "Ironwood Steakhouse",
+      "invoice_number": "CHK-9921",
+      "date": "2026-11-25",
+      "line_items": [
+        {
+          "description": "Ribeye 14oz",
+          "quantity": 2.0,
+          "unit_price": 52.0,
+          "amount": 104.0
+        },
+        {
+          "description": "Caesar Salad",
+          "quantity": 1.0,
+          "unit_price": 14.0,
+          "amount": 14.0
+        },
+        {
+          "description": "Craft Soda",
+          "quantity": 3.0,
+          "unit_price": 4.5,
+          "amount": 13.5
+        }
+      ],
+      "tax": 11.84,
+      "total": 158.34
+    }
+  },
+  "08_receipt_taco_bar.txt": {
+    "layout": "restaurant_receipt",
+    "expected_mismatch": false,
+    "expected": {
+      "vendor": "Sol y Luna Taqueria",
+      "invoice_number": "SYL-204",
+      "date": "2026-11-28",
+      "line_items": [
+        {
+          "description": "Carne Asada Taco",
+          "quantity": 3.0,
+          "unit_price": 4.5,
+          "amount": 13.5
+        },
+        {
+          "description": "Chips & Guacamole",
+          "quantity": 1.0,
+          "unit_price": 8.0,
+          "amount": 8.0
+        },
+        {
+          "description": "Horchata",
+          "quantity": 2.0,
+          "unit_price": 3.75,
+          "amount": 7.5
+        }
+      ],
+      "tax": 2.32,
+      "total": 31.32
+    }
+  },
+  "09_freelance_design.txt": {
+    "layout": "freelance_invoice",
+    "expected_mismatch": false,
+    "expected": {
+      "vendor": "Maya Lin Studio",
+      "invoice_number": "MLS-2026-08",
+      "date": "2026-12-01",
+      "line_items": [
+        {
+          "description": "Mobile Onboarding Wireframes",
+          "quantity": 12.0,
+          "unit_price": 95.0,
+          "amount": 1140.0
+        },
+        {
+          "description": "Design System Token Audit",
+          "quantity": 4.0,
+          "unit_price": 95.0,
+          "amount": 380.0
+        }
+      ],
+      "tax": 0.0,
+      "total": 1520.0
+    }
+  },
+  "10_freelance_dev_mismatch.txt": {
+    "layout": "freelance_invoice",
+    "expected_mismatch": true,
+    "expected": {
+      "vendor": "Devon Brooks Engineering",
+      "invoice_number": "DBE-119",
+      "date": "2026-12-03",
+      "line_items": [
+        {
+          "description": "FastAPI Auth Refactor",
+          "quantity": 10.0,
+          "unit_price": 120.0,
+          "amount": 1200.0
+        },
+        {
+          "description": "Automated Test Suite Setup",
+          "quantity": 5.0,
+          "unit_price": 120.0,
+          "amount": 600.0
+        }
+      ],
+      "tax": 0.0,
+      "total": 1700.0
+    }
+  },
+  "11_freelance_copywriting.txt": {
+    "layout": "freelance_invoice",
+    "expected_mismatch": false,
+    "expected": {
+      "vendor": "Elena Rostova Copywriting",
+      "invoice_number": "ER-2026-44",
+      "date": "2026-12-05",
+      "line_items": [
+        {
+          "description": "Landing Page Rewrite",
+          "quantity": 1.0,
+          "unit_price": 650.0,
+          "amount": 650.0
+        },
+        {
+          "description": "Product Launch Email Sequence",
+          "quantity": 3.0,
+          "unit_price": 150.0,
+          "amount": 450.0
+        }
+      ],
+      "tax": 0.0,
+      "total": 1100.0
+    }
+  },
+  "12_freelance_consulting.txt": {
+    "layout": "freelance_invoice",
+    "expected_mismatch": false,
+    "expected": {
+      "vendor": "Kai Patel Data Consulting",
+      "invoice_number": "KP-507",
+      "date": "2026-12-06",
+      "line_items": [
+        {
+          "description": "ETL Pipeline Architecture Review",
+          "quantity": 6.0,
+          "unit_price": 150.0,
+          "amount": 900.0
+        },
+        {
+          "description": "BigQuery Cost Optimization",
+          "quantity": 4.0,
+          "unit_price": 150.0,
+          "amount": 600.0
+        }
+      ],
+      "tax": 75.0,
+      "total": 1575.0
+    }
+  },
+  "13_messy_email_invoice.txt": {
+    "layout": "messy_unstructured",
+    "expected_mismatch": false,
+    "expected": {
+      "vendor": "BrightSpark Electrical",
+      "invoice_number": "BSE-309",
+      "date": "2026-12-07",
+      "line_items": [
+        {
+          "description": "LED panel replacements",
+          "quantity": 4.0,
+          "unit_price": 85.0,
+          "amount": 340.0
+        },
+        {
+          "description": "Labor",
+          "quantity": 2.0,
+          "unit_price": 90.0,
+          "amount": 180.0
+        }
+      ],
+      "tax": 41.6,
+      "total": 561.6
+    }
+  },
+  "14_messy_ocr_scan_mismatch.txt": {
+    "layout": "messy_unstructured",
+    "expected_mismatch": true,
+    "expected": {
+      "vendor": "Metro Courier Service",
+      "invoice_number": "MCS-718",
+      "date": "2026-12-08",
+      "line_items": [
+        {
+          "description": "same day pkg delivery",
+          "quantity": 2.0,
+          "unit_price": 22.5,
+          "amount": 45.0
+        },
+        {
+          "description": "rush downtown pickup",
+          "quantity": 1.0,
+          "unit_price": 18.0,
+          "amount": 18.0
+        }
+      ],
+      "tax": 5.04,
+      "total": 79.04
+    }
+  },
+  "15_messy_chat_receipt.txt": {
+    "layout": "messy_unstructured",
+    "expected_mismatch": false,
+    "expected": {
+      "vendor": "PixelPrint Co",
+      "invoice_number": "PP-612",
+      "date": "2026-12-10",
+      "line_items": [
+        {
+          "description": "Business cards (500)",
+          "quantity": 1.0,
+          "unit_price": 45.0,
+          "amount": 45.0
+        },
+        {
+          "description": "Vinyl banners",
+          "quantity": 2.0,
+          "unit_price": 65.0,
+          "amount": 130.0
+        }
+      ],
+      "tax": 0.0,
+      "total": 175.0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+   LA PETITE BISTRO
+   118 Mercer St, New York
+   Receipt #R-4410
+   11/18/2026  7:42 PM
+
+   2  Truffle Fries        12.00     24.00
+   1  Steak Frites         34.00     34.00
+   2  Sparkling Water       5.50     11.00
+
+   Subtotal                          69.00
+   NYC Tax                            6.12
+   TOTAL                             75.12
+   Thank you for dining with us!

@@ -1,0 +1,17 @@
+============================================================
+STRATUS CLOUD SYSTEMS INC.
+450 Market Street, Suite 900, San Francisco, CA 94105
+------------------------------------------------------------
+INVOICE #: INV-2026-1042
+INVOICE DATE: 2026-10-15
+BILL TO: Northstar Logistics LLC
+------------------------------------------------------------
+DESCRIPTION                     QTY    UNIT PRICE    AMOUNT
+Dedicated Kubernetes Cluster      2        450.00    900.00
+Managed Postgres (500GB)          1        220.00    220.00
+Outbound Data Transfer (TB)       5         18.00     90.00
+------------------------------------------------------------
+SUBTOTAL:                                           1210.00
+SALES TAX (8.0%):                                     96.80
+TOTAL DUE:                                         $1306.80
+============================================================

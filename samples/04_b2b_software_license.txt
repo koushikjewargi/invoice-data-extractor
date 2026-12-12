@@ -1,0 +1,10 @@
+VERDANT SECURITY LABS
+Billing Statement #VSL-9041
+Date: 11/12/2026
+
+Description                          Qty    Rate      Total
+Enterprise SSO Seat (Annual)          15   40.00     600.00
+SOC2 Compliance Audit Add-on           1  350.00     350.00
+
+Tax (0% Exempt): 0.00
+Total Payable: $950.00

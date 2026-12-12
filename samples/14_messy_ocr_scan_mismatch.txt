@@ -1,0 +1,6 @@
+METRO COURIER SERVICE
+inv# MCS-718   dt: 2026-12-08
+same day pkg delivery   2   x 22.50   45.00
+rush downtown pickup    1   x 18.00   18.00
+tax 5.04
+TOTAL PAID 79.04

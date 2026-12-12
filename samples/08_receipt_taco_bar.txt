@@ -1,0 +1,10 @@
+SOL Y LUNA TAQUERIA
+Ticket: SYL-204
+Date: Nov 28, 2026
+
+3 Carne Asada Taco ($4.50 ea)     13.50
+1 Chips & Guacamole               8.00
+2 Horchata ($3.75 ea)             7.50
+
+Tax: 2.32
+Total: $31.32

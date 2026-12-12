@@ -1,0 +1,13 @@
+APEX OFFICE SUPPLY CO.
+Invoice Number: AOS-88912
+Date: October 22, 2026
+Customer: Beacon Legal Group
+
+Itemized Charges:
+1. Ergonomic Mesh Task Chair | Qty: 4 | Unit: $215.00 | Line Total: $860.00
+2. Standing Desk Converter   | Qty: 2 | Unit: $145.50 | Line Total: $291.00
+3. Laser Printer Toner Pack  | Qty: 3 | Unit: $64.00  | Line Total: $192.00
+
+Subtotal: $1,343.00
+Tax: $107.44
+Amount Due: $1,450.44

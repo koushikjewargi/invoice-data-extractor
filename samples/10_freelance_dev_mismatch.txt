@@ -1,0 +1,9 @@
+DEVON BROOKS ENGINEERING
+Freelance Contractor Invoice #DBE-119
+Issued: 2026-12-03
+
+1. FastAPI Auth Refactor (10 hours x $120.00) -> $1,200.00
+2. Automated Test Suite Setup (5 hours x $120.00) -> $600.00
+
+Tax: $0.00
+Total Amount Due: $1,700.00

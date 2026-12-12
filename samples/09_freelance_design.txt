@@ -1,0 +1,13 @@
+INVOICE
+From: Maya Lin Studio (Product Design)
+Invoice ID: MLS-2026-08
+Date: 2026-12-01
+To: Finch Health Inc.
+
+Services Rendered:
+- Mobile Onboarding Wireframes: 12 hrs @ $95.00/hr = $1,140.00
+- Design System Token Audit: 4 hrs @ $95.00/hr = $380.00
+
+Tax: $0.00
+Total Due: $1,520.00
+Payment Terms: Net 15
